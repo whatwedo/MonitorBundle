@@ -14,6 +14,7 @@ use whatwedo\PhpCodingStandard\Set\WhatwedoSets;
 
 return ECSConfig::configure()
     ->withPaths([
+        __DIR__ . '/config',
         __DIR__ . '/src',
         __DIR__ . '/tests',
     ])
@@ -21,6 +22,7 @@ return ECSConfig::configure()
         WhatwedoSets::SYMFONY,
     ])
     ->withSkip([
+        __DIR__ . '/config/reference.php',
         NoSuperfluousPhpdocTagsFixer::class,
         FileCommentSniff::class,
         ClassCommentSniff::class,
