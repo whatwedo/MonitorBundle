@@ -30,7 +30,8 @@
         "symfony/twig-bundle": "^7.4|^8.0",
         "symfony/messenger": "^7.4|^8.0",
         "symfony/validator": "^7.4|^8.0",
-        "symfony/mercure-bundle": "^0.7"
+        "symfony/mercure-bundle": "^0.7",
+        "rector/rector": "^2.8"
     },
     "autoload": {
         "psr-4": {
