@@ -2,4 +2,7 @@
 /var/
 composer.lock
 .editorconfig
+.phpunit.cache/
 .phpunit.result.cache
+/config/reference.php
+/config/schema.json
